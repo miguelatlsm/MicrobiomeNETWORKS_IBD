@@ -1,0 +1,29 @@
+# R session files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+*.Rproj
+# Raw and participant-level data
+data/raw/*
+!data/raw/README.md
+# Generated results: preserve only the archived enrichment/REVIGO inputs and documentation.
+results/*
+!results/README.md
+!results/12B_revigo_manual/
+!results/12_enriquecimiento_GO/
+results/12_enriquecimiento_GO/*
+!results/12_enriquecimiento_GO/README.md
+!results/12_enriquecimiento_GO/12_manifest_REVIGO.csv
+!results/12_enriquecimiento_GO/12_GO_significativos.csv
+!results/12_enriquecimiento_GO/CD/
+!results/12_enriquecimiento_GO/UC/
+!results/12_enriquecimiento_GO/nonIBD/
+results/12_enriquecimiento_GO/*/*
+!results/12_enriquecimiento_GO/*/REVIGO/
+results/12_enriquecimiento_GO/*/REVIGO/*
+!results/12_enriquecimiento_GO/*/REVIGO/*.txt
+# OS and temporary files
+.DS_Store
+Thumbs.db
+~$*

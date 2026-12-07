@@ -1,0 +1,10 @@
+"Package","Version"
+"biomaRt","2.66.2"
+"knnmi","1.0"
+"igraph","2.3.4"
+"clusterProfiler",NA
+"org.Hs.eg.db",NA
+"AnnotationDbi","1.72.0"
+"GO.db",NA
+"magick","2.9.1"
+"BiocManager","1.30.27"
