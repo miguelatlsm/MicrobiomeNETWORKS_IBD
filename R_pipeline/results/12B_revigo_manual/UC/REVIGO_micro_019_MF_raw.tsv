@@ -1,0 +1,3 @@
+TermID	Name	Value	LogSize	Frequency	Uniqueness	Dispensability	Representative
+"GO:0016229"	"steroid dehydrogenase activity"	-1.5489983995338679	1.591064607026499	0.20835617940563655	1	0	null
+"GO:0018455"	"alcohol dehydrogenase [NAD(P)+] activity"	-1.522672344572627	1.7160033436347992	0.2796359249917754	1	0.52490107	null

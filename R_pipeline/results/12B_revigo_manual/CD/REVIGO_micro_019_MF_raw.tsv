@@ -1,0 +1,3 @@
+TermID	Name	Value	LogSize	Frequency	Uniqueness	Dispensability	Representative
+"GO:0008017"	"microtubule binding"	-3.1213292575719884	2.45484486000851	1.5571882881894945	1	0	null
+"GO:0015631"	"tubulin binding"	-2.4976174215725186	2.595496221825574	2.1548415396425047	1	0.68472155	null

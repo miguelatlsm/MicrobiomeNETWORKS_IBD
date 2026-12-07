@@ -1,0 +1,5 @@
+TermID	Name	Value	LogSize	Frequency	Uniqueness	Dispensability	Representative
+"GO:0001161"	"intronic transcription regulatory region sequence-specific DNA binding"	-1.4382234485029142	1.0791812460476249	0.060313630880579006	1	-0	null
+"GO:0001216"	"DNA-binding transcription activator activity"	-1.5531788439275263	2.656098202012832	2.4783419234565196	0.6220754673192488	0.63384717	null
+"GO:0001228"	"DNA-binding transcription activator activity, RNA polymerase II-specific"	-1.5531788439275263	2.6483600109809315	2.43447746463428	0.6220754673192488	0	null
+"GO:0016653"	"oxidoreductase activity, acting on NAD(P)H, heme protein as acceptor"	-1.4382234485029142	1.041392685158225	0.0548305735277991	1	-0	null
